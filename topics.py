@@ -16,13 +16,35 @@ days = st.number_input("Enter Days to Search (1-30):", min_value=1, max_value=30
 
 # List of broader keywords
 keywords = [
- "Affair Relationship Stories", "Reddit Update", "Reddit Relationship Advice", "Reddit Relationship", 
-"Reddit Cheating", "AITA Update", "Open Marriage", "Open Relationship", "X BF Caught", 
-"Stories Cheat", "X GF Reddit", "AskReddit Surviving Infidelity", "GurlCan Reddit", 
-"Cheating Story Actually Happened", "Cheating Story Real", "True Cheating Story", 
-"Reddit Cheating Story", "R/Surviving Infidelity", "Surviving Infidelity", 
-"Reddit Marriage", "Wife Cheated I Can't Forgive", "Reddit AP", "Exposed Wife", 
-"Cheat Exposed"
+ # Rabbit / Bunny stories (High demand, Low competition, Easy)
+ "AI Rabbit Story", "Rabbit Adventure", "Bunny Adventure", "Rabbit Rescue Story",
+ "Baby Bunny Journey", "Rabbit Warm Story", "Bunny Life AI", "Rabbit Family Story",
+
+ # Cat stories (High demand, Low competition, Easy)
+ "AI Cat Story", "Purrfect Tales", "Cat Rescue Story", "Kitten Adventure",
+ "Stray Cat Story", "Cat Journey AI", "Cat Mom Kitten Story", "Cat Transformation Story",
+
+ # Faith + animals (High demand, mostly Low competition)
+ "Jesus And Dogs", "God Loves Dogs", "Dog Bible Story", "Jesus Quiz",
+ "Faith Dog Story", "Jesus Animal Story", "Bible Story Animals", "Christian Dog Story",
+ "Guia de Jesus",
+
+ # Animal adventure / wildlife (Low competition)
+ "Animal Adventure AI", "Wildlife Story", "Animal Journey", "Animal Rescue Story",
+ "Wild Animals AI Story", "Baby Animal Survival", "Jungle Animals Story",
+ "USA Animals", "Animal Survival Story",
+
+ # Dog stories (High demand, mixed competition)
+ "Puppy Quest", "Dog Story AI", "Dog Rescue Story", "Labrador Story",
+ "Loyal Dog Story", "Dog Hustle", "Puppy Adventure", "Jack And Coco Story",
+
+ # Story / explainer formats (Low competition)
+ "Story Behind", "Animal Story Behind", "Gorilla Explain", "Gorilla Story",
+ "Baby Journey Story", "Eventful Baby Journey",
+
+ # Food and other niches (Low competition)
+ "Brazil Eat Food", "Eating Show AI", "PlanetaryMusic", "AI Music Visuals",
+ "Cartoon In Hindi", "Hindi AI Cartoon"
 ]
 
 # Fetch Data Button
